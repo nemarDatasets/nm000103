@@ -20,7 +20,7 @@
     "https://dx.doi.org/10.1038/sdata.2017.181",
     "https://dx.doi.org/10.1038/sdata.2017.40"
   ],
-  "HowToAcknowledge": "Please cite the dataset paper (https://doi.org/10.1101/2024.10.03.615261) as well as the original HBN publication (https://dx.doi.org/10.1038/sdata.2017.181).",
+  "HowToAcknowledge": "Please cite the dataset paper (https://doi.org/10.1101/2024.10.03.615261) as well as the original HBN publication (https://dx.doi.org/10.1038/sdata.2017.181) and the HBN EEG and eye-tracking resource paper (https://dx.doi.org/10.1038/sdata.2017.40).",
   "EthicsApprovals": [
     "Chesapeake Institutional Review Board"
   ],
