@@ -1,6 +1,6 @@
 {
   "participant_id": {
-    "Description": "The prticipant ID set in the HBN dataset"
+    "Description": "The participant ID set in the HBN dataset"
   },
   "release_number": {
     "Description": "The release in which the dataset was made available via the HBN project"
@@ -44,39 +44,194 @@
     "Description": "Encompasses outwardly directed behavioral problems, often seen in disorders like ADHD and conduct disorder."
   },
   "RestingState": {
-    "Description": "Availability status of the resting state task"
+    "Description": "Availability status of the resting state task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "DespicableMe": {
-    "Description": "Availability status of watching the Despicable Me"
+    "Description": "Availability status of watching the Despicable Me",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "FunwithFractals": {
-    "Description": "Availability status of watching the Fun with Fractals"
+    "Description": "Availability status of watching the Fun with Fractals",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "ThePresent": {
-    "Description": "Availability status of watching the The Present"
+    "Description": "Availability status of watching the The Present",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "DiaryOfAWimpyKid": {
-    "Description": "Availability status of watching the Diary Of A Wimpy Kid"
+    "Description": "Availability status of watching the Diary Of A Wimpy Kid",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "contrastChangeDetection_1": {
-    "Description": "Availability status of the 1st run of the contrast change task"
+    "Description": "Availability status of the 1st run of the contrast change task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "contrastChangeDetection_2": {
-    "Description": "Availability status of the 2nd run of the contrast change task"
+    "Description": "Availability status of the 2nd run of the contrast change task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "contrastChangeDetection_3": {
-    "Description": "Availability status of the 3rd run of the contrast change task"
+    "Description": "Availability status of the 3rd run of the contrast change task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "surroundSupp_1": {
-    "Description": "Availability status of the 1st run of the surround suppression task"
+    "Description": "Availability status of the 1st run of the surround suppression task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "surroundSupp_2": {
-    "Description": "Availability status of the 2nd run of the surround suppression task"
-  },
-  "seqLearning": {
-    "Description": "Availability status of the sequence learning task"
+    "Description": "Availability status of the 2nd run of the surround suppression task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
   },
   "symbolSearch": {
-    "Description": "Availability status of the symbol search task"
+    "Description": "Availability status of the symbol search task",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
+  },
+  "seqLearning6target": {
+    "Description": "Availability status of the sequence learning task (6 targets)",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
+  },
+  "seqLearning8target": {
+    "Description": "Availability status of the sequence learning task (8 targets)",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
+  },
+  "head_circumference": {
+    "Description": "Head circumference measured at the EEG session (CMI EEG metadata, EEG.head_dec).",
+    "Units": "cm"
+  },
+  "head_nasion_inion": {
+    "Description": "Nasion-to-inion distance measured at the EEG session (CMI EEG metadata, EEG.nasion_inion_dec).",
+    "Units": "cm"
+  },
+  "head_ear_to_ear": {
+    "Description": "Ear-to-ear distance measured at the EEG session (CMI EEG metadata, EEG.ear_ear_dec).",
+    "Units": "cm"
+  },
+  "cap_size": {
+    "Description": "Size of the EEG net used, named by the head-circumference range in cm it fits (CMI EEG metadata, EEG.net_size).",
+    "Levels": {
+      "47-51": "net for a head circumference of 47 to 51 cm",
+      "51-54": "net for a head circumference of 51 to 54 cm",
+      "54-56": "net for a head circumference of 54 to 56 cm",
+      "56-58": "net for a head circumference of 56 to 58 cm",
+      "58-60": "net for a head circumference of 58 to 60 cm"
+    }
+  },
+  "eyetracker": {
+    "Description": "Eye tracker(s) used for this participant's ET recordings.",
+    "Levels": {
+      "SMI RED-n Scientific": "SMI RED-n Scientific",
+      "SMI iView X": "SMI iView X"
+    }
+  },
+  "et_runs": {
+    "Description": "EEG runs with a matching eye-tracking recording."
+  },
+  "et_runs_aligned": {
+    "Description": "EEG runs whose ET recording was aligned to the EEG clock by trigger codes (grades A-C) and is included as *_physio.tsv.gz."
+  },
+  "et_grade_A": {
+    "Description": "ET runs with alignment grade A (trigger codes, dense, residual p95 within tolerance)."
+  },
+  "et_grade_B": {
+    "Description": "ET runs with alignment grade B (trigger codes, sparse or ambiguous offset vote, residual p95 within tolerance)."
+  },
+  "et_grade_C": {
+    "Description": "ET runs with alignment grade C (trigger codes, loose fit or implausible drift)."
+  },
+  "et_grade_D": {
+    "Description": "ET runs with alignment grade D (no usable trigger codes; blink-only offset; ET not included)."
+  },
+  "et_grade_F": {
+    "Description": "ET runs with alignment grade F (not aligned; ET not included)."
+  },
+  "et_blink_latency_mean_ms": {
+    "Description": "Mean across tasks of the per-recording median latency EEG blink peak (VEOG) minus ET blink onset, on the aligned times (including the eye-tracker latency).",
+    "Units": "ms"
+  },
+  "et_blink_latency_std_ms": {
+    "Description": "Standard deviation across tasks of the same per-recording latency.",
+    "Units": "ms"
+  },
+  "et_blink_latency_n_tasks": {
+    "Description": "Recordings entering the blink-latency mean (validated and strong ET/EEG blink coincidence, >=10 pairs)."
   }
 }

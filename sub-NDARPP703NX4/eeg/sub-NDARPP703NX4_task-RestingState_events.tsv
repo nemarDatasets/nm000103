@@ -8,6 +8,7 @@ onset	duration	sample	value	event_code
 202.946	n/a	101473	instructed_toOpenEyes	20
 222.946	n/a	111473	instructed_toCloseEyes	30
 224.978	n/a	112489	break cnt	break cnt
+224.978	n/a	112489	boundary	boundary
 263.626	n/a	131813	9999	9999
 264.924	n/a	132462	video_start	83
 304.328	n/a	152164	9999	9999

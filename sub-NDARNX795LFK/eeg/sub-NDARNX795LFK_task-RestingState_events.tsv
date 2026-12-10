@@ -12,4 +12,3 @@ onset	duration	sample	value	event_code
 438.228	n/a	219114	instructed_toOpenEyes	20
 458.228	n/a	229114	instructed_toCloseEyes	30
 498.226	n/a	249113	instructed_toOpenEyes	20
-502.753	n/a	251376.5	boundary	boundary

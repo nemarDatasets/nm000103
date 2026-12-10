@@ -5,6 +5,7 @@ onset	duration	sample	value	event_code
 65.984	n/a	32992	video_start	81
 183.378	n/a	91689	video_stop	101
 183.882	n/a	91941	break cnt	break cnt
+183.882	n/a	91941	boundary	boundary
 203.222	n/a	101611	contrastChangeB2_start	95
 208.99	n/a	104495	contrastTrial_start	5
 211.788	n/a	105894	right_target	9
@@ -81,4 +82,5 @@ onset	duration	sample	value	event_code
 372.202	n/a	186101	contrastTrial_start	5
 373.682	n/a	186841	dot_no2_ON	12
 378.56	n/a	189280	break cnt	break cnt
+378.56	n/a	189280	boundary	boundary
 379.514	n/a	189757	9999	9999

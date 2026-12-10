@@ -1,0 +1,42 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier"
+  },
+  "column": {
+    "Description": "Task availability column of participants.tsv"
+  },
+  "value": {
+    "Description": "Value of that column in participants.tsv",
+    "Levels": {
+      "unavailable": "no EEG recording of this task in the dataset",
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "available": "recording included, with usable EEG and the task's events (reasons that leave it usable are listed in code/availability_reasons.tsv)"
+    }
+  },
+  "reasons": {
+    "Description": "Every reason that applies, separated by ';' (the value is the first of unavailable, no_signal, no_events, missing_events that applies, otherwise available; the other reasons leave the data usable)",
+    "Levels": {
+      "no_signal": "recording included, but without usable EEG (all channels lost, flat or at the amplifier limits)",
+      "no_events": "recording included, but none of the task's own events",
+      "missing_events": "task events present, but some required ones absent or fewer than the task design",
+      "conversion_failed": "the EEG file could not be converted (listed in README)",
+      "no_data_in_quality_table": "the HBN release's quality table shows no data for this task",
+      "no_eeg_file": "the HBN release's quality table shows data, but the release has no EEG file of this task",
+      "no_eeg_file_no_quality_table": "the HBN release has no EEG file of this task (no quality table)",
+      "no_eeg_file_not_in_quality_table": "the HBN release has no EEG file of this task and no row for it in its quality table",
+      "not_recorded": "the HBN quality control lists no recording of this task",
+      "copy_of_other_participant": "the file is a copy of another participant's recording",
+      "extra_events": "more task events than the task design (e.g. a movie started twice, two CCD blocks in one file) (data usable)",
+      "other_task_data": "the file holds this task and also a segment of another task (`detail`) (data usable)",
+      "recorded_250hz": "recorded at 250 Hz; the file's 500 Hz sampling rate repeats each sample (data usable)",
+      "narrowband_interference": "narrowband interference on all channels at the frequency given in `detail` (data usable)",
+      "duplicated_block": "a contrast change detection block in this file repeats another block (data usable)",
+      "qc_caution": "marked 'caution' by the HBN quality control; no specific reason found (data usable)"
+    }
+  },
+  "detail": {
+    "Description": "What triggered each reason (event counts, other task's segments with their duration, interference frequency)"
+  }
+}

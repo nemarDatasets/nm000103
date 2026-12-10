@@ -13,6 +13,7 @@ onset	duration	sample	value	event_code
 311.996	n/a	155998	instructed_toCloseEyes	30
 351.998	n/a	175999	instructed_toOpenEyes	20
 356.574	n/a	178287	break cnt	break cnt
+356.574	n/a	178287	boundary	boundary
 391.128	n/a	195564	seqLearning_start	91
 397.394	n/a	198697	learningBlock_1	31
 397.428	n/a	198714	dot_no1_ON	11

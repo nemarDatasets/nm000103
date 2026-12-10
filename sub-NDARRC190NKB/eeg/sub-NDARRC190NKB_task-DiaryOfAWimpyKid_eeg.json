@@ -5,5 +5,12 @@
   "RecordingType": "continuous",
   "RecordingDuration": 118.936,
   "SamplingFrequency": 500,
-  "SoftwareFilters": "n/a"
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 129,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HeadCircumference": 54.0
 }

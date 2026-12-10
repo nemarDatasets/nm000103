@@ -1,28 +1,31 @@
 {
   "Name": "Healthy Brain Network EEG - Not for Commercial Use",
+  "BIDSVersion": "1.11.1",
+  "Version": "3.0.0",
   "License": "CC-BY-NC-SA 4.0",
   "Authors": [
     "Seyed Yahya Shirazi",
+    "Sergi Marsol Torrent",
     "Alexandre Franco",
     "Maurício Scopel Hoffmann",
     "Nathalia B. Esper",
     "Dung Truong",
     "Arnaud Delorme",
-    "Michael Milham",
+    "Amit Majumdar",
+    "Michael P. Milham",
     "Scott Makeig"
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1101/2024.10.03.615261",
     "https://dx.doi.org/10.1038/sdata.2017.181",
-    "https://dx.doi.org/10.1038/sdata.2017.40",
-    "add_BIDS_sdata_DOI_here"
+    "https://dx.doi.org/10.1038/sdata.2017.40"
   ],
-  "HowToAcknowledge": "Please cite the following papers when using this dataset: https://dx.doi.org/10.1038/sdata.2017.181, https://dx.doi.org/10.1038/sdata.2017.40",
+  "HowToAcknowledge": "Please cite the dataset paper (https://doi.org/10.1101/2024.10.03.615261) as well as the original HBN publication (https://dx.doi.org/10.1038/sdata.2017.181) and the HBN EEG and eye-tracking resource paper (https://dx.doi.org/10.1038/sdata.2017.40).",
   "EthicsApprovals": [
     "Chesapeake Institutional Review Board"
   ],
-  "BIDSVersion": "1.9.0",
   "HEDVersion": "8.3.0",
-  "SourceDatesets": [
+  "SourceDatasets": [
     {
       "URL": "s3://fcp-indi/data/Projects/HBN"
     }
@@ -37,8 +40,15 @@
     {
       "Name": "bids-matlab-tools",
       "Version": "9.1"
+    },
+    {
+      "Name": "hbn_et",
+      "Description": "24-bit BDF EEG files, BIDS sidecars"
+    },
+    {
+      "Name": "hbn_et",
+      "Description": "Eye tracking: SMI recordings aligned to the EEG clock by trigger codes and exported as BIDS physio (see README)"
     }
   ],
-  "DatasetDOI": "10.82901/nemar.nm000103",
-  "Version": "2.0.0"
+  "DatasetDOI": "10.82901/nemar.nm000103"
 }

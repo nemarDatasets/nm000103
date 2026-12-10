@@ -77,4 +77,3 @@ onset	duration	sample	value	event_code	user_answer	correct_answer	target_count
 342.776	n/a	171388	dot_no2_ON	12	n/a	n/a	6
 343.356	n/a	171678	dot_no2_OFF	22	1-2-3-5-6-4-5	1-6-4-2-3-5-2	6
 365.44	n/a	182720	seqLearning_stop	50	n/a	n/a	6
-365.967	n/a	182983.5	boundary	boundary	n/a	n/a	6

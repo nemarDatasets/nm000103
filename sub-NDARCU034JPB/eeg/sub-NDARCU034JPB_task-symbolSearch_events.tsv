@@ -10,4 +10,5 @@ onset	duration	sample	value	event_code	user_answer	correct_answer
 190.19	n/a	95095	trialResponse	14	0	1
 190.204	n/a	95102	newPage	20	n/a	n/a
 193.234	n/a	96617	break cnt	break cnt	n/a	n/a
+193.234	n/a	96617	boundary	boundary	n/a	n/a
 222.37	n/a	111185	9999	9999	n/a	n/a

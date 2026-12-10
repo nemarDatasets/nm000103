@@ -78,14 +78,17 @@ onset	duration	sample	value	event_code	user_answer	correct_answer	target_count
 230.258	n/a	115129	dot_no2_OFF	22	1-6-3-5-4-2-2	1-6-4-2-3-5-2	6
 263.902	n/a	131951	seqLearning_stop	50	n/a	n/a	6
 265.578	n/a	132789	break cnt	break cnt	n/a	n/a	6
+265.578	n/a	132789	boundary	boundary	n/a	n/a	n/a
 305.21	n/a	152605	9999	9999	n/a	n/a	6
 307.14	n/a	153570	video_start	83	n/a	n/a	6
 408.076	n/a	204038	9999	9999	n/a	n/a	6
 409.104	n/a	204552	video_start	83	n/a	n/a	6
 579.656	n/a	289828	video_stop	103	n/a	n/a	6
 580.2	n/a	290100	break cnt	break cnt	n/a	n/a	6
+580.2	n/a	290100	boundary	boundary	n/a	n/a	n/a
 684.802	n/a	342401	9999	9999	n/a	n/a	6
 685.84	n/a	342920	video_start	82	n/a	n/a	6
 848.83	n/a	424415	video_stop	102	n/a	n/a	6
 849.424	n/a	424712	break cnt	break cnt	n/a	n/a	6
+849.424	n/a	424712	boundary	boundary	n/a	n/a	n/a
 909.482	n/a	454741	9999	9999	n/a	n/a	6
