@@ -1,0 +1,30 @@
+{
+  "participant_id": {
+    "Description": "Participant whose ET recording is not included."
+  },
+  "task": {
+    "Description": "Task of the EEG run the ET recording belongs to."
+  },
+  "run": {
+    "Description": "Run index of that EEG run (n/a if the task has one run)."
+  },
+  "system": {
+    "Description": "Eye tracker system ID from the ET file header."
+  },
+  "grade": {
+    "Description": "Alignment grade.",
+    "Levels": {
+      "D": "no usable trigger codes; only a blink-based offset was possible, so the recording is not included",
+      "F": "could not be aligned"
+    }
+  },
+  "reason": {
+    "Description": "Why trigger-code alignment failed.",
+    "Levels": {
+      "too_few_matches": "fewer than 2 trigger codes matched between ET and EEG",
+      "no_common_codes": "no trigger code shared by the ET file and the EEG events",
+      "empty_samples": "ET file has no samples",
+      "no_data_header": "ET file has no readable data header"
+    }
+  }
+}

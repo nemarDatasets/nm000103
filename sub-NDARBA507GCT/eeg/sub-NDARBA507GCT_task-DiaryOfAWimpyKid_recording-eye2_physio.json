@@ -1,0 +1,183 @@
+{
+  "SamplingFrequency": 119.5,
+  "SamplingFrequencyHeader": 120.0,
+  "SamplingNote": "SamplingFrequency is measured from the timestamps (median interval); the device header value can differ, and sampling may be irregular (e.g. SMI drops to ~15 Hz during tracking loss). Use `timestamp`.",
+  "StartTime": -29.993857547701815,
+  "Columns": [
+    "timestamp",
+    "x_coordinate",
+    "y_coordinate",
+    "pupil_size",
+    "tracking_lost",
+    "r_dia_y",
+    "r_validity",
+    "r_plane",
+    "r_epos_x",
+    "r_epos_y",
+    "r_epos_z",
+    "r_gvec_x",
+    "r_gvec_y",
+    "r_gvec_z",
+    "timing",
+    "latency",
+    "pupil_confidence",
+    "h_pos_x",
+    "h_pos_y",
+    "h_pos_z",
+    "h_rot_x",
+    "h_rot_y",
+    "h_rot_z",
+    "frame",
+    "aux1",
+    "device_time"
+  ],
+  "PhysioType": "eyetrack",
+  "RecordingType": "continuous",
+  "RecordedEye": "right",
+  "Manufacturer": "SensoMotoric Instruments (SMI)",
+  "ManufacturersModelName": "iView X (System ID 'egi')",
+  "SampleCoordinateSystem": "gaze-on-screen",
+  "SampleCoordinateUnits": "pixel",
+  "ScreenResolution": [
+    800,
+    600
+  ],
+  "TaskName": "DiaryOfAWimpyKid",
+  "timestamp": {
+    "Description": "Time of the sample on the EEG clock (aligned).",
+    "Units": "s"
+  },
+  "x_coordinate": {
+    "Description": "Gaze x (R POR X [px]); n/a where the eye tracker reported (0, 0) px (lost tracking, see tracking_lost).",
+    "Units": "pixel"
+  },
+  "y_coordinate": {
+    "Description": "Gaze y (R POR Y [px]); n/a where the eye tracker reported (0, 0) px (lost tracking, see tracking_lost).",
+    "Units": "pixel"
+  },
+  "tracking_lost": {
+    "Description": "1 where the eye tracker reported gaze (0, 0) px, its code for lost tracking (x_coordinate and y_coordinate are then n/a); 0 otherwise; n/a where the raw gaze value is missing.",
+    "Levels": {
+      "0": "gaze reported",
+      "1": "tracking lost (gaze (0, 0) px)"
+    }
+  },
+  "pupil_size": {
+    "Description": "Pupil diameter (R Dia X [px]).",
+    "Units": "px"
+  },
+  "CropWindowEEGSeconds": [
+    -30.0,
+    122.28
+  ],
+  "SampleGaps": {
+    "gap_count": 10,
+    "gap_total_s": 1.229,
+    "gap_longest_s": 0.218,
+    "gap_fraction": 0.0081,
+    "span_s": 151.708,
+    "n_samples": 18006
+  },
+  "AlignmentToEEG": {
+    "Method": "trigger codes",
+    "OffsetSeconds": 0.0125095718364454,
+    "TriggerFitOffsetSeconds": 0.0025095718364454,
+    "LatencySeconds": 0.01,
+    "LatencySource": "per-tracker (iView X)",
+    "Description": "ET sample times include a constant ET-to-EEG latency L, estimated from saccades in the horizontal EOG, which the trigger fit does not capture; t = a + b\u00b7(t_ET \u2212 t_ref) + L, with a = TriggerFitOffsetSeconds, b = 1 + DriftPPM\u00b710^-6 and t_ref = ReferenceDeviceTime (OffsetSeconds = TriggerFitOffsetSeconds + LatencySeconds). Trigger message rows are not shifted.",
+    "ReferenceDeviceTime": 3271.830746,
+    "DriftPPM": 34.031253575372844,
+    "MatchedEvents": 3,
+    "ResidualMedianMs": 2.509571836445428,
+    "Residual95Ms": 2.5925125720467594,
+    "Grade": "B",
+    "GradeReason": "sparse_codes",
+    "FinalGrade": "B",
+    "BlinkValidation": "pass",
+    "BlinkValidationMethod": "Coincidence of eye-tracker blink onsets with EEG blinks after alignment; EEG blinks from a periocular vertical-EOG detector and from BLINKER; pass if either detector passes"
+  },
+  "r_dia_y": {
+    "Description": "Raw device column 'R Dia Y [px]'.",
+    "Units": "px"
+  },
+  "r_validity": {
+    "Description": "Raw device column 'R Validity'.",
+    "Units": "n/a"
+  },
+  "r_plane": {
+    "Description": "Raw device column 'R Plane'.",
+    "Units": "n/a"
+  },
+  "r_epos_x": {
+    "Description": "Raw device column 'R EPOS X'.",
+    "Units": "n/a"
+  },
+  "r_epos_y": {
+    "Description": "Raw device column 'R EPOS Y'.",
+    "Units": "n/a"
+  },
+  "r_epos_z": {
+    "Description": "Raw device column 'R EPOS Z'.",
+    "Units": "n/a"
+  },
+  "r_gvec_x": {
+    "Description": "Raw device column 'R GVEC X'.",
+    "Units": "n/a"
+  },
+  "r_gvec_y": {
+    "Description": "Raw device column 'R GVEC Y'.",
+    "Units": "n/a"
+  },
+  "r_gvec_z": {
+    "Description": "Raw device column 'R GVEC Z'.",
+    "Units": "n/a"
+  },
+  "timing": {
+    "Description": "Raw device column 'Timing'.",
+    "Units": "n/a"
+  },
+  "latency": {
+    "Description": "Raw device column 'Latency'.",
+    "Units": "n/a"
+  },
+  "pupil_confidence": {
+    "Description": "Raw device column 'Pupil Confidence'.",
+    "Units": "n/a"
+  },
+  "h_pos_x": {
+    "Description": "Raw device column 'H POS X [mm]'.",
+    "Units": "mm"
+  },
+  "h_pos_y": {
+    "Description": "Raw device column 'H POS Y [mm]'.",
+    "Units": "mm"
+  },
+  "h_pos_z": {
+    "Description": "Raw device column 'H POS Z [mm]'.",
+    "Units": "mm"
+  },
+  "h_rot_x": {
+    "Description": "Raw device column 'H ROT X [\u00c2\u00b0]'.",
+    "Units": "\u00c2\u00b0"
+  },
+  "h_rot_y": {
+    "Description": "Raw device column 'H ROT Y [\u00c2\u00b0]'.",
+    "Units": "\u00c2\u00b0"
+  },
+  "h_rot_z": {
+    "Description": "Raw device column 'H ROT Z [\u00c2\u00b0]'.",
+    "Units": "\u00c2\u00b0"
+  },
+  "frame": {
+    "Description": "Raw device column 'Frame'.",
+    "Units": "n/a"
+  },
+  "aux1": {
+    "Description": "Raw device column 'Aux1'.",
+    "Units": "n/a"
+  },
+  "device_time": {
+    "Description": "Raw device column 'device clock'.",
+    "Units": "n/a"
+  }
+}

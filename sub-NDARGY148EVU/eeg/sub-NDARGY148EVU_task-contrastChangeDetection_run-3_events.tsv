@@ -74,4 +74,5 @@ onset	duration	sample	value	event_code	feedback
 206.652	n/a	103326	right_buttonPress	13	smiley_face
 208.064	n/a	104032	contrastTrial_start	5	n/a
 214.43	n/a	107215	break cnt	break cnt	n/a
+214.43	n/a	107215	boundary	boundary	n/a
 243.254	n/a	121627	9999	9999	n/a

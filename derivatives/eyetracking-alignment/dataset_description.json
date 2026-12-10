@@ -1,0 +1,17 @@
+{
+  "Name": "HBN eye-tracking to EEG alignment",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-SA 4.0",
+  "GeneratedBy": [
+    {
+      "Name": "hbn_et",
+      "Description": "Eye-tracking to EEG alignment (trigger codes, blink validation) and its quality control"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "../../"
+    }
+  ]
+}

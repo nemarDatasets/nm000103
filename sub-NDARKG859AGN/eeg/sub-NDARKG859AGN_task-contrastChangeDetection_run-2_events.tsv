@@ -76,10 +76,12 @@ onset	duration	sample	value	event_code	feedback
 202.158	n/a	101079	right_buttonPress	13	smiley_face
 202.868	n/a	101434	contrastTrial_start	5	n/a
 209.23	n/a	104615	break cnt	break cnt	n/a
+209.23	n/a	104615	boundary	boundary	n/a
 236.418	n/a	118209	9999	9999	n/a
 237.45	n/a	118725	video_start	83	n/a
 407.996	n/a	203998	video_stop	103	n/a
 408.514	n/a	204257	break cnt	break cnt	n/a
+408.514	n/a	204257	boundary	boundary	n/a
 442.49	n/a	221245	contrastChangeB3_start	96	n/a
 448.298	n/a	224149	contrastTrial_start	5	n/a
 452.694	n/a	226347	right_target	9	n/a
@@ -154,4 +156,5 @@ onset	duration	sample	value	event_code	feedback
 610.42	n/a	305210	left_buttonPress	12	smiley_face
 611.49	n/a	305745	contrastTrial_start	5	n/a
 617.85	n/a	308925	break cnt	break cnt	n/a
+617.85	n/a	308925	boundary	boundary	n/a
 643.35	n/a	321675	9999	9999	n/a

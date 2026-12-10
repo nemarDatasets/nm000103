@@ -13,4 +13,5 @@ onset	duration	sample	value	event_code
 711.516	n/a	355758	instructed_toCloseEyes	30
 751.516	n/a	375758	instructed_toOpenEyes	20
 756.036	n/a	378018	break cnt	break cnt
+756.036	n/a	378018	boundary	boundary
 804.204	n/a	402102	9999	9999

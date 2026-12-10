@@ -1,0 +1,188 @@
+{
+  "SamplingFrequency": 60.02,
+  "SamplingFrequencyHeader": 60.0,
+  "SamplingNote": "SamplingFrequency is measured from the timestamps (median interval); the device header value can differ, and sampling may be irregular (e.g. SMI drops to ~15 Hz during tracking loss). Use `timestamp`.",
+  "StartTime": 39.166850256007095,
+  "Columns": [
+    "timestamp",
+    "x_coordinate",
+    "y_coordinate",
+    "pupil_size",
+    "tracking_lost",
+    "r_raw_x",
+    "r_raw_y",
+    "r_dia_x",
+    "r_dia_y",
+    "r_cr1_x",
+    "r_cr1_y",
+    "r_cr2_x",
+    "r_cr2_y",
+    "r_validity",
+    "r_plane",
+    "r_epos_x",
+    "r_epos_y",
+    "r_epos_z",
+    "r_gvec_x",
+    "r_gvec_y",
+    "r_gvec_z",
+    "timing",
+    "pupil_confidence",
+    "trigger",
+    "frame",
+    "aux1",
+    "device_time"
+  ],
+  "PhysioType": "eyetrack",
+  "RecordingType": "continuous",
+  "RecordedEye": "right",
+  "Manufacturer": "SensoMotoric Instruments (SMI)",
+  "ManufacturersModelName": "RED-n Scientific",
+  "SampleCoordinateSystem": "gaze-on-screen",
+  "SampleCoordinateUnits": "pixel",
+  "ScreenResolution": [
+    800,
+    600
+  ],
+  "TaskName": "contrastChangeDetection",
+  "timestamp": {
+    "Description": "Time of the sample on the EEG clock (aligned).",
+    "Units": "s"
+  },
+  "x_coordinate": {
+    "Description": "Gaze x (R POR X [px]); n/a where the eye tracker reported (0, 0) px (lost tracking, see tracking_lost).",
+    "Units": "pixel"
+  },
+  "y_coordinate": {
+    "Description": "Gaze y (R POR Y [px]); n/a where the eye tracker reported (0, 0) px (lost tracking, see tracking_lost).",
+    "Units": "pixel"
+  },
+  "tracking_lost": {
+    "Description": "1 where the eye tracker reported gaze (0, 0) px, its code for lost tracking (x_coordinate and y_coordinate are then n/a); 0 otherwise; n/a where the raw gaze value is missing.",
+    "Levels": {
+      "0": "gaze reported",
+      "1": "tracking lost (gaze (0, 0) px)"
+    }
+  },
+  "pupil_size": {
+    "Description": "Pupil diameter (R Mapped Diameter [mm]).",
+    "Units": "mm"
+  },
+  "CropWindowEEGSeconds": [
+    -30.0,
+    242.026
+  ],
+  "SampleGaps": {
+    "gap_count": 0,
+    "gap_total_s": 0.0,
+    "gap_longest_s": 0.0,
+    "gap_fraction": 0.0,
+    "span_s": 176.748,
+    "n_samples": 10599
+  },
+  "AlignmentToEEG": {
+    "Method": "trigger codes",
+    "OffsetSeconds": 134.07366607654643,
+    "TriggerFitOffsetSeconds": 134.01656607654644,
+    "LatencySeconds": 0.0571,
+    "LatencySource": "per-tracker (RED-n 401)",
+    "Description": "ET sample times include a constant ET-to-EEG latency L, estimated from saccades in the horizontal EOG, which the trigger fit does not capture; t = a + b\u00b7(t_ET \u2212 t_ref) + L, with a = TriggerFitOffsetSeconds, b = 1 + DriftPPM\u00b710^-6 and t_ref = ReferenceDeviceTime (OffsetSeconds = TriggerFitOffsetSeconds + LatencySeconds). Trigger message rows are not shifted.",
+    "ReferenceDeviceTime": 74387.3224565,
+    "DriftPPM": 9.444305931305408,
+    "MatchedEvents": 232,
+    "ResidualMedianMs": 1.2865776735964118,
+    "Residual95Ms": 3.859821698766552,
+    "Grade": "A",
+    "GradeReason": "dense_codes",
+    "FinalGrade": "A",
+    "BlinkValidation": "pass",
+    "BlinkValidationMethod": "Coincidence of eye-tracker blink onsets with EEG blinks after alignment; EEG blinks from a periocular vertical-EOG detector and from BLINKER; pass if either detector passes"
+  },
+  "r_raw_x": {
+    "Description": "Raw device column 'R Raw X [px]'.",
+    "Units": "px"
+  },
+  "r_raw_y": {
+    "Description": "Raw device column 'R Raw Y [px]'.",
+    "Units": "px"
+  },
+  "r_dia_x": {
+    "Description": "Raw device column 'R Dia X [px]'.",
+    "Units": "px"
+  },
+  "r_dia_y": {
+    "Description": "Raw device column 'R Dia Y [px]'.",
+    "Units": "px"
+  },
+  "r_cr1_x": {
+    "Description": "Raw device column 'R CR1 X [px]'.",
+    "Units": "px"
+  },
+  "r_cr1_y": {
+    "Description": "Raw device column 'R CR1 Y [px]'.",
+    "Units": "px"
+  },
+  "r_cr2_x": {
+    "Description": "Raw device column 'R CR2 X [px]'.",
+    "Units": "px"
+  },
+  "r_cr2_y": {
+    "Description": "Raw device column 'R CR2 Y [px]'.",
+    "Units": "px"
+  },
+  "r_validity": {
+    "Description": "Raw device column 'R Validity'.",
+    "Units": "n/a"
+  },
+  "r_plane": {
+    "Description": "Raw device column 'R Plane'.",
+    "Units": "n/a"
+  },
+  "r_epos_x": {
+    "Description": "Raw device column 'R EPOS X'.",
+    "Units": "n/a"
+  },
+  "r_epos_y": {
+    "Description": "Raw device column 'R EPOS Y'.",
+    "Units": "n/a"
+  },
+  "r_epos_z": {
+    "Description": "Raw device column 'R EPOS Z'.",
+    "Units": "n/a"
+  },
+  "r_gvec_x": {
+    "Description": "Raw device column 'R GVEC X'.",
+    "Units": "n/a"
+  },
+  "r_gvec_y": {
+    "Description": "Raw device column 'R GVEC Y'.",
+    "Units": "n/a"
+  },
+  "r_gvec_z": {
+    "Description": "Raw device column 'R GVEC Z'.",
+    "Units": "n/a"
+  },
+  "timing": {
+    "Description": "Raw device column 'Timing'.",
+    "Units": "n/a"
+  },
+  "pupil_confidence": {
+    "Description": "Raw device column 'Pupil Confidence'.",
+    "Units": "n/a"
+  },
+  "trigger": {
+    "Description": "Raw device column 'Trigger': the SMI hardware trigger input. HBN sent its trigger codes to the eye tracker as messages instead, which are the trigger rows of physioevents (with their eye-tracker clock time in device_time); this column is 0 in this recording.",
+    "Units": "n/a"
+  },
+  "frame": {
+    "Description": "Raw device column 'Frame'.",
+    "Units": "n/a"
+  },
+  "aux1": {
+    "Description": "Raw device column 'Aux1'.",
+    "Units": "n/a"
+  },
+  "device_time": {
+    "Description": "Raw device column 'device clock'.",
+    "Units": "n/a"
+  }
+}
