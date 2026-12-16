@@ -1,0 +1,38 @@
+{
+  "Columns": [
+    "onset",
+    "duration",
+    "trial_type",
+    "value",
+    "x",
+    "y",
+    "device_time"
+  ],
+  "OnsetSource": "timestamp",
+  "TaskName": "FunwithFractals",
+  "Description": "Eye-tracker events on the EEG clock: trigger codes received by the eye tracker, and device-detected fixations, saccades and blinks (SMI); Gazepoint blinks are invalid-pupil runs of 50-500 ms.",
+  "TriggerTiming": "Trigger rows are on the trigger fit (TriggerFitOffsetSeconds in the physio sidecar), i.e. at the times of the matching EEG events; fixations, saccades and blinks include the eye tracker's latency (LatencySeconds), like the samples.",
+  "trial_type": {
+    "Levels": {
+      "trigger": "Trigger code received by the eye tracker",
+      "fixation": "Fixation",
+      "saccade": "Saccade",
+      "blink": "Blink"
+    }
+  },
+  "value": {
+    "Description": "Trigger code (for trigger rows)."
+  },
+  "x": {
+    "Description": "Fixation/saccade-start x position",
+    "Units": "pixel"
+  },
+  "y": {
+    "Description": "Fixation/saccade-start y position",
+    "Units": "pixel"
+  },
+  "device_time": {
+    "Description": "Time of the row on the eye tracker's own clock, before alignment: when the eye tracker stamped the trigger message, or the start of the fixation, saccade or blink (the same clock as the physio column device_time).",
+    "Units": "s"
+  }
+}

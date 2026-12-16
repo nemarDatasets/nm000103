@@ -2,11 +2,11 @@
   "onset": {
     "LongName": "Event onset",
     "Description": "Position (latency) of event marker in seconds relative to the start.",
-    "Units": "seconds"
+    "Units": "s"
   },
   "duration": {
     "Description": "Duration of the event, set typically to n/a. Instead, the duration of the event is determined by the onset/offset flags or the next event.",
-    "Units": "seconds"
+    "Units": "s"
   },
   "sample": {
     "Description": "Temporal position (latency) of event marker relative to the start, in data frames."
@@ -14,25 +14,34 @@
   "value": {
     "Description": "The event marker value (type).",
     "Levels": {
-        "video_start": "Video stream started",
-        "video_stop": "Video stream completed and stopped"
+      "video_start": "Video stream started",
+      "video_stop": "Video stream completed and stopped",
+      "9999": "Synchronization code sent by the stimulus computer at the start of the paradigm (the same code is sent to the eye tracker)."
     },
     "HED": {
-    "video_start": "(Def/play-video, Onset)",
-    "video_stop": "(Def/play-video, Offset)"
+      "video_start": "(Def/play-video, Onset)",
+      "video_stop": "(Def/play-video, Offset)",
+      "9999": "(Experiment-control, Label/sync-9999)"
     }
   },
   "event_code": {
     "Description": "The original code used during data collection to indicate an event marker.",
     "Levels": {
-        "84": "Video stream started",
-        "104": "Video stream completed and stopped"
+      "84": "Video stream started",
+      "104": "Video stream completed and stopped",
+      "9999": "Synchronization code sent by the stimulus computer at the start of the paradigm (the same code is sent to the eye tracker)."
     }
   },
-  "hed_defs":{
+  "hed_defs": {
     "Description": "Metadata dictionary for defining the stimulus",
-    "HED":{
-      "play-video_def" : "(Definition/play-video,((Visual-presentation, Computer-screen, (Movie, Temporal-rate/24 Hz)), (Auditory-presentation, Loudspeaker)))"
+    "HED": {
+      "play-video_def": "(Definition/play-video,((Visual-presentation, Computer-screen, (Movie, Temporal-rate/24 Hz)), (Auditory-presentation, Loudspeaker)))"
     }
+  },
+  "StimulusPresentation": {
+    "OperatingSystem": "Linux",
+    "SoftwareName": "Psychtoolbox",
+    "SoftwareVersion": "3",
+    "HeadStabilization": "chin rest"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "StimulusPresentation": {
+    "OperatingSystem": "Linux",
+    "SoftwareName": "Psychtoolbox",
+    "SoftwareVersion": "3",
+    "HeadStabilization": "chin rest",
+    "ScreenDistance": 0.7,
+    "ScreenOrigin": [
+      "top",
+      "left"
+    ],
+    "ScreenResolution": [
+      800,
+      600
+    ],
+    "ScreenSize": [
+      0.321,
+      0.24
+    ]
+  }
+}

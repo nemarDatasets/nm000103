@@ -129,4 +129,3 @@ onset	duration	sample	value	event_code	background	foreground_contrast	stimulus_c
 267.016	2.4	133508	stim_ON	8	1	0	3
 269.926	n/a	134963	fixpoint_ON	4	n/a	n/a	n/a
 270.436	2.4	135218	stim_ON	8	0	0	1
-276.425	n/a	138212.5	boundary	boundary	n/a	n/a	n/a

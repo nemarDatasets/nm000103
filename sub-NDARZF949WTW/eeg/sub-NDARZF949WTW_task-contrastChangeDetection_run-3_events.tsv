@@ -221,4 +221,5 @@ onset	duration	sample	value	event_code	feedback
 213.454	n/a	106727	right_buttonPress	13	non_target
 213.754	n/a	106877	right_buttonPress	13	non_target
 217.68	n/a	108840	break cnt	break cnt	n/a
+217.68	n/a	108840	boundary	boundary	n/a
 246.032	n/a	123016	9999	9999	n/a

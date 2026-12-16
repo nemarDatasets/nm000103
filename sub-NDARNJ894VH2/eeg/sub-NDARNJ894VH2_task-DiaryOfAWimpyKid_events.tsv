@@ -3,6 +3,7 @@ onset	duration	sample	value	event_code
 1.072	n/a	536	video_start	81
 118.47	n/a	59235	video_stop	101
 118.992	n/a	59496	break cnt	break cnt
+118.992	n/a	59496	boundary	boundary
 168.472	n/a	84236	contrastChangeB2_start	95
 174.218	n/a	87109	contrastTrial_start	5
 177.02	n/a	88510	stim_ON	8

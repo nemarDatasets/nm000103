@@ -1,0 +1,103 @@
+{
+  "participant_id": {
+    "Description": "Participant of the included ET recording."
+  },
+  "task": {
+    "Description": "Task of the EEG run the ET recording is aligned to."
+  },
+  "run": {
+    "Description": "Run index of that EEG run (n/a if the task has one run)."
+  },
+  "dataset": {
+    "Description": "HBN-EEG release (NEMAR dataset ID) the EEG run comes from."
+  },
+  "system": {
+    "Description": "Eye tracker system ID from the ET file header."
+  },
+  "effective_rate_hz": {
+    "Description": "Sampling rate measured from the ET timestamps.",
+    "Units": "Hz"
+  },
+  "method": {
+    "Description": "Alignment method."
+  },
+  "grade": {
+    "Description": "Alignment grade (README, section Eye tracking).",
+    "Levels": {
+      "A": "trigger codes, dense, residual p95 within tolerance",
+      "B": "trigger codes, sparse or ambiguous offset vote, residual p95 within tolerance",
+      "C": "trigger codes, loose fit or implausible drift"
+    }
+  },
+  "offset_s": {
+    "Description": "Offset a of the trigger-code fit t_eeg = a + b * (t_eye - t_ref) (sidecar AlignmentToEEG.TriggerFitOffsetSeconds); the timestamps use a + latency_ms / 1000 (AlignmentToEEG.OffsetSeconds).",
+    "Units": "s"
+  },
+  "drift_ppm": {
+    "Description": "Clock drift (b - 1) * 1e6 (sidecar AlignmentToEEG.DriftPPM).",
+    "Units": "ppm"
+  },
+  "matched_codes": {
+    "Description": "Trigger codes matched between ET and EEG and kept by the fit."
+  },
+  "residual_p95_ms": {
+    "Description": "95th percentile of the absolute fit residuals.",
+    "Units": "ms"
+  },
+  "latency_ms": {
+    "Description": "Eye-tracker latency added to the trigger-code fit: the delay between the eye tracker's timestamps and the eye movements they show, measured from saccades in the EOG of the EEG (sidecar AlignmentToEEG.LatencySeconds).",
+    "Units": "ms"
+  },
+  "latency_source": {
+    "Description": "Where latency_ms comes from.",
+    "Levels": {
+      "per-tracker (RED-n 401)": "the value of SMI RED-n unit RNX1023401",
+      "per-tracker (RED-n 402 60 Hz)": "the value of SMI RED-n unit RNX1023402 at 60 Hz",
+      "per-tracker (RED-n 402 30 Hz)": "the value of SMI RED-n unit RNX1023402 at 30 Hz",
+      "per-tracker (iView X)": "the value of SMI iView X",
+      "recording saccade refit": "this recording's own saccade lag (see timing_flag)"
+    }
+  },
+  "timing_flag": {
+    "Description": "Timing flag of this recording (details in timing_note and the sidecar AlignmentToEEG.TimingFlag/TimingNote).",
+    "Levels": {
+      "et_sync_refit_saccade": "the eye-tracker clock of this recording is offset by about -0.5 s from its trigger codes; its own saccade lag is used instead of the system latency",
+      "et_sync_jump": "the ET-EEG lag jumps within the recording (inside an ET data gap); the eye-tracking data after the jump are misaligned",
+      "et_sync_shift_unknown_onset": "the ET-EEG lag differs from the system latency over part of the recording, and where the change starts is unknown; that part is misaligned",
+      "n/a": "none"
+    }
+  },
+  "timing_note": {
+    "Description": "Details of timing_flag for this recording; n/a when there is no flag."
+  },
+  "blink_validation": {
+    "Description": "Outcome of the independent check of the alignment against blinks: eye-tracker blinks vs EEG blinks from a vertical-EOG detector and from BLINKER; a recording passes if either detector passes (sidecar AlignmentToEEG.BlinkValidation).",
+    "Levels": {
+      "pass": "ET-EEG blink coincidence peaks at a lag between -0.35 and +0.2 s after alignment and stands above chance",
+      "fail": "enough blinks, but the coincidence peak is outside that window or not above chance",
+      "inconclusive": "too few blinks to decide (fewer than 10 ET or 20 EEG blinks)",
+      "na": "blink coincidence could not be computed (no usable blink signal)"
+    }
+  },
+  "gap_count": {
+    "Description": "Sample gaps: intervals longer than 3x the median sample interval."
+  },
+  "gap_total_s": {
+    "Description": "Time not covered by samples in those gaps.",
+    "Units": "s"
+  },
+  "gap_longest_s": {
+    "Description": "Longest gap.",
+    "Units": "s"
+  },
+  "gap_fraction": {
+    "Description": "gap_total_s / span_s."
+  },
+  "span_s": {
+    "Description": "Time from the first to the last sample of the ET file.",
+    "Units": "s"
+  },
+  "n_samples": {
+    "Description": "Samples in the ET file."
+  }
+}

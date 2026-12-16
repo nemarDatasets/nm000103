@@ -2,11 +2,11 @@
   "onset": {
     "LongName": "Event onset",
     "Description": "Position (latency) of event marker in seconds relative to the start.",
-    "Units": "seconds"
+    "Units": "s"
   },
   "duration": {
     "Description": "Duration of the event, set typically to n/a. Instead, the duration of the event is determined by the onset/offset flags or the next event.",
-    "Units": "seconds"
+    "Units": "s"
   },
   "sample": {
     "Description": "Temporal position (latency) of event marker relative to the start, in data frames."
@@ -16,12 +16,66 @@
     "Levels": {
       "instructed_toOpenEyes": "A voice prompt instructed subject to open their eyes",
       "instructed_toCloseEyes": "A voice prompt instructed subject to open their eyes",
-      "resting_start": "Recording of Resting State task started"
+      "resting_start": "Recording of Resting State task started",
+      "9999": "Synchronization code sent by the stimulus computer at the start of the paradigm (the same code is sent to the eye tracker).",
+      "boundary": "EEGLAB boundary event: discontinuity in the data. One sits at each 'break cnt' inside a file (a pause in the recording, same onset), so that EEGLAB treats the pause as a discontinuity.",
+      "break cnt": "Acquisition-software (EGI Net Station) marker 'break cnt' (value 'epoch' in the raw files): start of a recording epoch, i.e. a continuous recording segment; a recording that was paused and resumed has one per segment.",
+      "dot_no1_OFF": "Dot number 1 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no1_ON": "Dot number 1 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no2_OFF": "Dot number 2 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no2_ON": "Dot number 2 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no3_OFF": "Dot number 3 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no3_ON": "Dot number 3 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no4_OFF": "Dot number 4 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no4_ON": "Dot number 4 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no5_OFF": "Dot number 5 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no5_ON": "Dot number 5 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no6_OFF": "Dot number 6 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no6_ON": "Dot number 6 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "dot_no7_OFF": "Dot number 7 turned white (marker of another paradigm, seqLearning8target, recorded in this run)",
+      "dot_no7_ON": "Dot number 7 turned black (marker of another paradigm, seqLearning8target, recorded in this run)",
+      "dot_no8_OFF": "Dot number 8 turned white (marker of another paradigm, seqLearning8target, recorded in this run)",
+      "dot_no8_ON": "Dot number 8 turned black (marker of another paradigm, seqLearning8target, recorded in this run)",
+      "learningBlock_1": "Start of the first block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "learningBlock_2": "Start of the second block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "learningBlock_3": "Start of the thrid block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "learningBlock_4": "Start of the forth block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "learningBlock_5": "Start of the fifth block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "seqLearning_start": "Sequence Learning task started (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "video_start": "Video stream started (marker of another paradigm, DespicableMe/DiaryOfAWimpyKid/FunwithFractals/ThePresent, recorded in this run)",
+      "video_stop": "Video stream completed and stopped (marker of another paradigm, DespicableMe/DiaryOfAWimpyKid/FunwithFractals/ThePresent, recorded in this run)"
     },
     "HED": {
       "instructed_toOpenEyes": "Sensory-event, Instructional, Cue, (Auditory-presentation, Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/now-open-your-eyes))))",
       "instructed_toCloseEyes": "Sensory-event, Instructional, Cue, (Auditory-presentation, Loudspeaker, ((Human-agent, Female), (Speak, (Sentence, Label/now-close-your-eyes))))",
-      "resting_start": "(Def/resting-start, Onset)"
+      "resting_start": "(Def/resting-start, Onset)",
+      "9999": "(Experiment-control, Label/sync-9999)",
+      "boundary": "(Data-break-marker, Label/boundary)",
+      "break cnt": "(Data-break-marker, Label/break-cnt)",
+      "dot_no1_OFF": "(Experiment-structure, Label/dot-no1-OFF)",
+      "dot_no1_ON": "(Experiment-structure, Label/dot-no1-ON)",
+      "dot_no2_OFF": "(Experiment-structure, Label/dot-no2-OFF)",
+      "dot_no2_ON": "(Experiment-structure, Label/dot-no2-ON)",
+      "dot_no3_OFF": "(Experiment-structure, Label/dot-no3-OFF)",
+      "dot_no3_ON": "(Experiment-structure, Label/dot-no3-ON)",
+      "dot_no4_OFF": "(Experiment-structure, Label/dot-no4-OFF)",
+      "dot_no4_ON": "(Experiment-structure, Label/dot-no4-ON)",
+      "dot_no5_OFF": "(Experiment-structure, Label/dot-no5-OFF)",
+      "dot_no5_ON": "(Experiment-structure, Label/dot-no5-ON)",
+      "dot_no6_OFF": "(Experiment-structure, Label/dot-no6-OFF)",
+      "dot_no6_ON": "(Experiment-structure, Label/dot-no6-ON)",
+      "dot_no7_OFF": "(Experiment-structure, Label/dot-no7-OFF)",
+      "dot_no7_ON": "(Experiment-structure, Label/dot-no7-ON)",
+      "dot_no8_OFF": "(Experiment-structure, Label/dot-no8-OFF)",
+      "dot_no8_ON": "(Experiment-structure, Label/dot-no8-ON)",
+      "learningBlock_1": "(Experiment-structure, Label/learningBlock-1)",
+      "learningBlock_2": "(Experiment-structure, Label/learningBlock-2)",
+      "learningBlock_3": "(Experiment-structure, Label/learningBlock-3)",
+      "learningBlock_4": "(Experiment-structure, Label/learningBlock-4)",
+      "learningBlock_5": "(Experiment-structure, Label/learningBlock-5)",
+      "seqLearning_start": "(Experiment-structure, Label/seqLearning-start)",
+      "video_start": "(Experiment-structure, Label/video-start)",
+      "video_stop": "(Experiment-structure, Label/video-stop)"
     }
   },
   "event_code": {
@@ -29,13 +83,50 @@
     "Levels": {
       "20": "A voice prompt instructed subject to open their eyes",
       "30": "A voice prompt instructed subject to open their eyes",
-      "90": "Recording of Resting State task started"
+      "90": "Recording of Resting State task started",
+      "101": "Video stream completed and stopped (marker of another paradigm, DiaryOfAWimpyKid, recorded in this run)",
+      "102": "Video stream completed and stopped (marker of another paradigm, FunwithFractals, recorded in this run)",
+      "103": "Video stream completed and stopped (marker of another paradigm, DespicableMe, recorded in this run)",
+      "11": "Dot number 1 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "12": "The left mouse button was pressed (marker of another paradigm, contrastChangeDetection/seqLearning6target/seqLearning8target, recorded in this run)",
+      "13": "The right mouse button was pressed (marker of another paradigm, contrastChangeDetection/seqLearning6target/seqLearning8target, recorded in this run)",
+      "14": "Dot number 4 turned black (marker of another paradigm, seqLearning6target/seqLearning8target/symbolSearch, recorded in this run)",
+      "15": "Dot number 5 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "16": "Dot number 6 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "17": "Dot number 7 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "18": "Dot number 8 turned black (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "21": "Dot number 1 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "22": "Dot number 2 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "23": "Dot number 3 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "24": "Dot number 4 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "25": "Dot number 5 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "26": "Dot number 6 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "27": "Dot number 7 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "28": "Dot number 8 turned white (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "31": "Start of the first block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "32": "Start of the second block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "33": "Start of the thrid block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "34": "Start of the forth block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "35": "Start of the fifth block of sequence learning (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "81": "Video stream started (marker of another paradigm, DiaryOfAWimpyKid, recorded in this run)",
+      "82": "Video stream started (marker of another paradigm, FunwithFractals, recorded in this run)",
+      "83": "Video stream started (marker of another paradigm, DespicableMe, recorded in this run)",
+      "91": "Sequence Learning task started (marker of another paradigm, seqLearning6target/seqLearning8target, recorded in this run)",
+      "9999": "Synchronization code sent by the stimulus computer at the start of the paradigm (the same code is sent to the eye tracker).",
+      "boundary": "EEGLAB boundary event: discontinuity in the data. One sits at each 'break cnt' inside a file (a pause in the recording, same onset), so that EEGLAB treats the pause as a discontinuity.",
+      "break cnt": "Acquisition-software (EGI Net Station) marker 'break cnt' (value 'epoch' in the raw files): start of a recording epoch, i.e. a continuous recording segment; a recording that was paused and resumed has one per segment."
     }
   },
   "hed_definitions": {
     "Description": "",
     "HED": {
       "resting_state_def": "(Definition/resting-start, ((Visual-presentation, (Foreground-view, (Black, Cross), (Center-of, Computer-screen)), (Background-view, White)), Recording))"
-  }
+    }
+  },
+  "StimulusPresentation": {
+    "OperatingSystem": "Linux",
+    "SoftwareName": "Psychtoolbox",
+    "SoftwareVersion": "3",
+    "HeadStabilization": "chin rest"
   }
 }

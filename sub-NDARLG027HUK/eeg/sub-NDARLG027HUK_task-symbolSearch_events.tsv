@@ -21,6 +21,7 @@ onset	duration	sample	value	event_code	user_answer	correct_answer
 521.018	n/a	260509	trialResponse	14	1	1
 521.024	n/a	260512	newPage	20	n/a	n/a
 523.704	n/a	261852	break cnt	break cnt	n/a	n/a
+523.704	n/a	261852	boundary	boundary	n/a	n/a
 524.638	n/a	262319	9999	9999	n/a	n/a
 526.034	n/a	263017	video_start	83	n/a	n/a
 583.632	n/a	291816	9999	9999	n/a	n/a

@@ -3,8 +3,13 @@
   "TaskName": "contrastChangeDetection",
   "EEGChannelCount": 129,
   "EEGReference": "Cz",
-  "RecordingType": "continuous",
-  "RecordingDuration": 685.1180000000001,
+  "RecordingType": "discontinuous",
+  "RecordingDuration": 685.118,
   "SamplingFrequency": 500,
-  "SoftwareFilters": "n/a"
+  "SoftwareFilters": "n/a",
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 0
 }

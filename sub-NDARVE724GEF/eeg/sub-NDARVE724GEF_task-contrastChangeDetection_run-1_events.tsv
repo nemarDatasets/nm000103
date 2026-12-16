@@ -77,7 +77,7 @@ onset	duration	sample	value	event_code	feedback
 227.36	n/a	113680	right_target	9	n/a
 229.762	n/a	114881	contrastTrial_start	5	n/a
 236.124	n/a	118062	break cnt	break cnt	n/a
+236.124	n/a	118062	boundary	boundary	n/a
 263.154	n/a	131577	9999	9999	n/a
 264.996	n/a	132498	video_start	82	n/a
 427.992	n/a	213996	video_stop	102	n/a
-428.507	n/a	214253.5	boundary	boundary	n/a

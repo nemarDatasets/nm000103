@@ -3,4 +3,5 @@ onset	duration	sample	value	event_code
 1.03	n/a	515	video_start	83
 171.58	n/a	85790	video_stop	103
 172.184	n/a	86092	break cnt	break cnt
+172.184	n/a	86092	boundary	boundary
 237.338	n/a	118669	9999	9999

@@ -4,7 +4,12 @@
   "EEGChannelCount": 129,
   "EEGReference": "Cz",
   "RecordingType": "continuous",
-  "RecordingDuration": 934.8200000000001,
+  "RecordingDuration": 934.82,
   "SamplingFrequency": 500,
-  "SoftwareFilters": "n/a"
+  "SoftwareFilters": "n/a",
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MISCChannelCount": 0,
+  "TriggerChannelCount": 0
 }

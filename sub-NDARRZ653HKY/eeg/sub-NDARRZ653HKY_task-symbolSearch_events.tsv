@@ -15,4 +15,3 @@ onset	duration	sample	value	event_code	user_answer	correct_answer
 166.208	n/a	83104	trialResponse	14	0	0
 172.488	n/a	86244	trialResponse	14	1	1
 172.504	n/a	86252	newPage	20	n/a	n/a
-176.283	n/a	88141.5	boundary	boundary	n/a	n/a

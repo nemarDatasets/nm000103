@@ -95,7 +95,7 @@ onset	duration	sample	value	event_code	feedback
 207.12	n/a	103560	right_buttonPress	13	non_target
 207.36	n/a	103680	right_buttonPress	13	non_target
 211.622	n/a	105811	break cnt	break cnt	n/a
+211.622	n/a	105811	boundary	boundary	n/a
 243.802	n/a	121901	9999	9999	n/a
 245.678	n/a	122839	video_start	82	n/a
 408.664	n/a	204332	video_stop	102	n/a
-409.199	n/a	204599.5	boundary	boundary	n/a

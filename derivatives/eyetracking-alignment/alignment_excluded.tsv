@@ -1,0 +1,14 @@
+participant_id	task	run	system	grade	reason
+sub-NDAREL622FA6	RestingState	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARET653TAM	FunwithFractals	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARFH674DWX	RestingState	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARFW444PN1	DespicableMe	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARFX721WR8	DespicableMe	n/a	SMI RED-n RNX1023401	D	too_few_matches
+sub-NDARGY148EVU	RestingState	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARMV410ZFY	DespicableMe	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARNU282ZYZ	FunwithFractals	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARPV249ZRF	DiaryOfAWimpyKid	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARPV249ZRF	surroundSupp	1	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARXM398VU8	DiaryOfAWimpyKid	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARXM398VU8	FunwithFractals	n/a	SMI RED-n RNX1023401	F	too_few_matches
+sub-NDARYJ389DWX	RestingState	n/a	SMI iViewX (egi)	F	no_common_codes
