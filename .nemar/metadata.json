@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Healthy Brain Network EEG - Not for Commercial Use",
-  "description": "The Healthy Brain Network EEG dataset comprises high-resolution electroencephalogram recordings and behavioral responses from child and adolescent participants collected during structured EEG tasks. The dataset includes hierarchical event descriptors for systematic meta-analysis, behavioral questionnaire-derived factors (P-factor, attention, internalizing/externalizing behaviors), and quality control metrics. This BIDS-formatted resource advances understanding of neurodevelopmental and mental health phenotypes through integrated neurophysiological and behavioral assessment. Additional funding sources are acknowledged at https://childmind.org/science/global-open-science/healthy-brain-network/#donors",
-  "methods_description": "EEG data were collected during various cognitive and behavioral tasks from HBN participants. Behavioral responses including reaction times and accuracy were recorded concurrently with EEG acquisition. Events are annotated using Hierarchical Event Descriptors (HED version 8.3.0) to enable systematic meta-analysis. Quality control procedures verified data integrity, task completeness, and preprocessing readiness.",
+  "description": "The Healthy Brain Network EEG (HBN-EEG) Not-for-Commercial-Use release provides BIDS-formatted high-density EEG, behavioral and eye-tracking data from children and young adults (5-21 years) in the Child Mind Institute Healthy Brain Network. It contains 447 participants and 3521 EEG recordings, 3258 of them with eye tracking. Participants performed passive tasks (resting state, surround suppression, movie watching) and active tasks (contrast change detection, sequence learning, symbol search). Events carry HED annotations, and participant-level psychopathology factors derived from the CBCL are included.",
+  "methods_description": "EEG was recorded at 500 Hz with a 128-channel HydroCel Geodesic Sensor Net (Magstim EGI) using Net Station, stored in 24-bit BDF without filtering or resampling. Eye tracking was recorded with SMI trackers and aligned to the EEG clock by trigger codes. Data were converted to BIDS with HED-annotated events, and basic quality control results are listed in participants.tsv.",
   "license": "CC-BY-NC-SA 4.0",
   "dataset_type": "raw",
   "authors": {
@@ -93,6 +93,11 @@
           "scheme": "ROR"
         }
       ]
+    },
+    "Sergi Marsol Torrent": {},
+    "Amit Majumdar": {},
+    "Michael P. Milham": {
+      "orcid": "0000-0003-3532-1210"
     }
   },
   "keywords": [
@@ -100,25 +105,32 @@
       "term": "EEG"
     },
     {
-      "term": "child and adolescent mental health"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
     },
     {
-      "term": "neurodevelopment"
+      "term": "eye tracking"
     },
     {
-      "term": "behavioral assessment"
+      "term": "Healthy Brain Network"
     },
     {
-      "term": "hierarchical event descriptors"
+      "term": "pediatric mental health"
     },
     {
-      "term": "internalizing and externalizing behaviors"
+      "term": "children and young adults"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "contrast change detection"
     },
     {
       "term": "HED"
     },
     {
-      "term": "Healthy Brain Network"
+      "term": "BIDS"
     }
   ],
   "related_identifiers": [
@@ -138,14 +150,19 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=nm000103",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.5281/zenodo.17306881",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "10.1101/2024.10.03.615261",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000103",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -153,9 +170,12 @@
       "funder_name": "See https://childmind.org/science/global-open-science/healthy-brain-network/#donors"
     },
     {
-      "funder_name": "NIH",
+      "funder_name": "NIH/NIMH",
       "award_number": "R01MH125934",
       "award_title": "BIDS data preparation"
+    },
+    {
+      "funder_name": "Child Mind Institute"
     }
   ],
   "resource_type_general": "Dataset",
@@ -163,5 +183,17 @@
   "modalities": [
     "eeg"
   ],
-  "source_hash": "ff03a22a5148723b5891a5281901803d634a3f8803ad35fe550b9ad30897757d"
+  "sizes": [
+    "438 GB (20056 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".gitattributes",
+    ".gz",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "21a8a402b809fad404490791d53051d99f111d3467f476051fafc5309293bda3"
 }
